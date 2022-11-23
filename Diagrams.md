@@ -16,4 +16,5 @@ Mustafa Kepenek:
 Ahmethan Ozcan:
 
 <ins>Email Verification</ins>
+
 ![28483 email_verification](https://user-images.githubusercontent.com/85957900/203586506-315cd8c8-2d58-4dde-8e95-f719c323995c.png)

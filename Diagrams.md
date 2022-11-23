@@ -8,6 +8,7 @@ Ege Sezginers diagrams;
 ![sequence1-Sayfa -2 drawio](https://user-images.githubusercontent.com/59451387/203568414-b941b78d-06dc-4ba0-9cae-3f31534c1c6a.png)
 
 Mustafa Kepenek:
+
 [mustafakepenek_cs308_match_list_sequence.drawio.pdf](https://github.com/SU-CS308-22FA/Sahaya-Team24/files/10076299/mustafakepenek_cs308_match_list_sequence.drawio.pdf)
 
 [mustafakepenek_cs308_match_listfilter_sequence.drawio.pdf](https://github.com/SU-CS308-22FA/Sahaya-Team24/files/10076305/mustafakepenek_cs308_match_listfilter_sequence.drawio.pdf)

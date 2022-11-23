@@ -18,3 +18,7 @@ Ahmethan Ozcan:
 <ins>Email Verification</ins>
 
 ![28483 email_verification](https://user-images.githubusercontent.com/85957900/203586506-315cd8c8-2d58-4dde-8e95-f719c323995c.png)
+
+<ins>Email Notification</ins>
+
+![28483 send_notification_email](https://user-images.githubusercontent.com/85957900/203621075-d75dbe8f-46a2-4c56-b213-5b68f930ea4c.png)

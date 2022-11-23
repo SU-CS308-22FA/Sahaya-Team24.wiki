@@ -1,0 +1,6 @@
+Welcome to the Sahaya-Team24 wiki!
+
+![sequence1-Sayfa -1 drawio (1)](https://user-images.githubusercontent.com/59451387/203568400-39e767b5-4938-43c6-b5db-e89ac9c8ab27.png)
+
+
+![sequence1-Sayfa -2 drawio](https://user-images.githubusercontent.com/59451387/203568414-b941b78d-06dc-4ba0-9cae-3f31534c1c6a.png)

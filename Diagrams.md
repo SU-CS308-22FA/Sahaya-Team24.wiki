@@ -22,3 +22,15 @@ Ahmethan Ozcan:
 <ins>Email Notification</ins>
 
 ![28483 send_notification_email](https://user-images.githubusercontent.com/85957900/203621075-d75dbe8f-46a2-4c56-b213-5b68f930ea4c.png)
+
+Dogukan Cem Saracoglu:
+
+<ins>Referee & Player account creation and login</ins>
+
+![user_story_19](https://user-images.githubusercontent.com/105238554/203801709-f8bb4929-da3d-4636-8a95-e77b44121306.png)
+
+<ins>Filter user lists</ins>
+
+![user_story_20](https://user-images.githubusercontent.com/105238554/203801975-2ccbba9f-f4f7-4b86-a08d-96f6f3a5d6ae.png)
+
+
